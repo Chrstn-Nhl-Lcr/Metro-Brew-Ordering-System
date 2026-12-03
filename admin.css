@@ -1,0 +1,59 @@
+body {
+    background-image: url('image.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    min-height: 100vh;
+    color: #fff;
+}
+
+/* GLASS CARD (same as login) */
+.glass-card {
+    background-color: rgba(12, 4, 4, 0.6);
+    border: 1px solid #c98c0a;
+    border-radius: 15px;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+}
+
+/* HEADER */
+.dashboard-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.dashboard-header h2 {
+    font-weight: 700;
+}
+
+/* STATS */
+.stat-card {
+    background-color: rgba(12, 4, 4, 0.6);
+    border: 1px solid #c98c0a;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+}
+
+/* TABLE */
+.table {
+    background-color: transparent;
+}
+
+.table th,
+.table td {
+    color: #fff;
+}
+
+/* BUTTON */
+.btn-gold {
+    background-color: #c98c0a;
+    border: none;
+    color: #000;
+    font-weight: 600;
+}
+
+.btn-gold:hover {
+    background-color: #e6a814;
+}

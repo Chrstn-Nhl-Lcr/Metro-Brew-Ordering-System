@@ -1,0 +1,23 @@
+.receipt-wrapper {
+            background: rgba(255, 255, 255, 0.08);
+            border: 2px dashed #8b5e3c;
+            border-radius: 12px;
+            backdrop-filter: blur(8px);
+            padding: 30px;
+            max-width: 600px;
+            margin: 50px auto;
+            font-family: 'Courier New', Courier, monospace;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+        .receipt-header { border-bottom: 1px solid rgba(255,255,255,0.2); margin-bottom: 20px; padding-bottom: 10px; }
+        .receipt-details p { margin: 8px 0; font-size: 1.1rem; }
+        .receipt-footer { border-top: 1px solid rgba(255,255,255,0.2); margin-top: 20px; padding-top: 10px; font-size: 0.9rem; color: #bbb; }
+        .btn-home { margin-top: 20px; width: 100%; }
+        table { width:100%; margin-top:20px; }
+        th, td { padding:8px; border-bottom:1px solid rgba(255,255,255,0.2); }
+
+        body {
+    background: url("pic.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: #cebdbd; /* keep text readable */
+}

@@ -1,0 +1,70 @@
+body {
+    background-image: url('image.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+.login-bg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-card {
+    background-color: #0c040454;
+    padding: 2rem;
+    border-radius: 1rem;
+    border: 1px solid #c98c0a;
+    width: 100%;
+    max-width: 400px;
+}
+
+.btn-signin {
+    background-color: #ffffff;
+    color: #ffffff;
+    border: 1px solid #c98c0a;
+}
+
+.forgot-link {
+    font-size: 0.875rem;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+/* LOGO */
+.logo-login {
+    height: 70px;
+    display: block;
+    margin: 0 auto 2px auto; /* ⬅ reduces space below logo */
+}
+
+/* TEXT */
+.brand-login {
+    font-size: 26px;
+    font-weight: 700;
+    font-family: 'Segoe UI', sans-serif;
+    color: #ffffff;
+    margin-top: 0; /* ⬅ removes extra gap */
+    line-height: 1.1; /* ⬅ tightens vertical spacing */
+}
+
+.login-bg {
+    display: flex;
+    flex-direction: column; /* ⬅ stack logo + card vertically */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* spacing between logo and card */
+.login-bg .text-center {
+    margin-bottom: 10px;
+}

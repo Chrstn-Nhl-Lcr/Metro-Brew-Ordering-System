@@ -1,0 +1,61 @@
+body {
+    background-image: url('image.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    min-height: 100vh; 
+}
+
+.custom-navbar{
+background-color: #fff;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.logo{
+height: 80px;
+width:auto;
+border-radius:50%;
+}
+
+.brand-area{
+gap:15px;
+}
+
+.brand-item{
+font-size:24px;
+font-weight:bold;
+color:#a07c06;
+}
+
+.nav-link{
+font-weight:600;
+margin-left:15px;
+text-transform:uppercase;
+color:#6d560b !important;
+}
+
+.nav-link:hover{
+color:#a07c06 !important;
+
+}
+
+.btn-join {
+    background-color: #faf7f4;
+    color: #fff;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-join:hover {
+    background-color: #f5eee8;
+    transform: translateY(-2px); 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2); 
+}
+
+
+.btn-join:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+

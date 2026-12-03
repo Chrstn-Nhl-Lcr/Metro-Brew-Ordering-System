@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Contact - Metro Brew</title>
+    <link rel="stylesheet" href="menu.css">
+</head>
+
+<body class="bg-dark">
+
+    <nav class="navbar navbar-expand-lg custom-navbar">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center brand-area" href="index2.0.php">
+                <img src="dc.webp" class="logo">
+                <span class="brand-item ms-2">Metro Brew</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navmenu">
+                <ul class="navbar-nav ms-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu2.0.php">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact2.0.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about2.0.html">About</a>
+                    </li>
+                </ul>
+
+                <div class="ms-auto d-flex gap-2">
+
+                    <a href="cart.php" class="btn btn-light rounded-pill px-3 py-1 fw-bold">
+                        🛒 Cart
+                    </a>
+
+                    <a href="index.html" class="btn btn-join rounded-pill px-3 py-1 fw-bold">
+                        Signout
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <section class="contact-section py-5">
+        <div class="container">
+            <div class="row g-5 align-items-start">
+
+                <div class="col-md-7">
+                    <h2 class="display-5 fw-bold text-warning mb-4">Get in Touch</h2>
+
+                    <!-- ✅ FIXED FORM -->
+                    <form action="send_message.php" method="POST" class="p-4 rounded-4 border border-warning shadow-lg"
+                        style="background-color: #0c040454;">
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label text-light">Full Name</label>
+                                <input type="text" name="name" class="form-control bg-dark text-light border-secondary"
+                                    placeholder="John Doe" required>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label text-light">Email</label>
+                                <input type="email" name="email"
+                                    class="form-control bg-dark text-light border-secondary"
+                                    placeholder="example@email.com" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label text-light">Subject</label>
+                            <input type="text" name="subject" class="form-control bg-dark text-light border-secondary"
+                                placeholder="Order Inquiry / Feedback">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label text-light">Message</label>
+                            <textarea name="message" class="form-control bg-dark text-light border-secondary" rows="4"
+                                placeholder="How can we help you today?" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-outline-warning rounded-pill w-100 fw-bold py-2 mt-2">
+                            Send Message
+                        </button>
+
+                    </form>
+                </div>
+
+                <div class="col-md-5 mt-5 mt-md-0">
+                    <h2 class="display-5 fw-bold text-warning mb-4">Visit Us</h2>
+
+                    <div class="text-light mb-4">
+                        <p class="lead"><strong>Location:</strong><br> Bulan Campus, Sorsogon State University</p>
+                        <p class="lead"><strong>Phone:</strong><br> +63 945 250 6936</p>
+                        <p class="lead"><strong>Email:</strong><br> hello@metrobrew.com</p>
+                    </div>
+
+                    <h4 class="text-warning mt-5 mb-3">Operating Hours</h4>
+
+                    <div class="p-3 border border-secondary rounded shadow-sm bg-dark">
+                        <ul class="list-unstyled text-light mb-0">
+                            <li class="d-flex justify-content-between border-bottom border-secondary py-2">
+                                <span>Mon - Fri</span> <span>7:00 AM - 9:00 PM</span>
+                            </li>
+                            <li class="d-flex justify-content-between border-bottom border-secondary py-2">
+                                <span>Saturday</span> <span>8:00 AM - 10:00 PM</span>
+                            </li>
+                            <li class="d-flex justify-content-between py-2">
+                                <span>Sunday</span> <span class="text-secondary italic">Closed</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-light text-center p-3 border-top border-secondary">
+        <p>© 2026 Metro Brew</p>
+    </footer>
+
+    <!-- TOAST -->
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 9999">
+        <div id="messageToast" class="toast align-items-center text-bg-success border-0">
+            <div class="d-flex">
+                <div class="toast-body">
+                    ✅ Message sent successfully! Thank you for your support in our small business.
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+
+        if (params.get("success") === "1") {
+            let toast = new bootstrap.Toast(document.getElementById("messageToast"));
+            toast.show();
+
+            // remove ?success=1 from URL (clean)
+            window.history.replaceState({}, document.title, window.location.pathname);
+        }
+    </script>
+
+</body>
+
+</html>

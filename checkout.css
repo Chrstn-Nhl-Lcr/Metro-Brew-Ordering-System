@@ -1,0 +1,216 @@
+.custom-navbar {
+    padding: 10px 0 !important;
+}
+
+.custom-navbar .container {
+    display: flex !important;
+    align-items: center !important;
+}
+
+.custom-navbar .navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+.custom-navbar .navbar-nav {
+    align-items: center;
+}
+
+.custom-navbar .nav-link {
+    padding: 8px 12px;
+}
+
+.container {
+    max-width: 1140px;
+}
+
+body {
+    background-image: url('image.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+
+.hero-banner {
+    background-position: 80%;
+}
+
+.hero-content .overline1,
+.hero-content .hero-title,
+.hero-content .content-desc {
+    color: #FFFFFF;
+}
+
+.custom-navbar {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    height: 80px;
+    width: auto;
+    border-radius: 50%;
+}
+
+.brand-area {
+    gap: 15px;
+}
+
+.brand-item {
+    font-size: 24px;
+    font-weight: bold;
+    color: #a07c06;
+}
+
+.nav-link {
+    font-weight: 600;
+    margin-left: 15px;
+    text-transform: uppercase;
+    color: #6d560b !important;
+}
+
+.nav-link:hover {
+    color: #a07c06 !important;
+
+}
+
+.btn-join:hover {
+    background-color: #8b5e3c;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.btn-join:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+.card {
+    color: #b5c75d;
+    text-align: center;
+    left: 15%;
+    background-color: #4237378f;
+    border-color: #ffc107;
+    height: 50%;
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+
+
+.card h5 {
+    font-weight: bold;
+}
+
+.card {
+    height: 400px;             
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* ===== FIX IMAGE SIZE (KEY FIX) ===== */
+.card-img-top {
+    width: 100%;
+    height: 200px;             
+    object-fit: cover;        
+}
+
+/* ===== MAKE BODY FILL SPACE EVENLY ===== */
+.card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+
+
+.card-body input[type="number"] {
+    text-align: center;
+}
+
+.card h5 {
+    margin-top: 5px;
+    font-weight: 600;
+}
+
+.card p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.custom-navbar .container {
+    display: flex;
+    align-items: center;
+}
+
+.custom-navbar .navbar-nav {
+    align-items: center;
+}
+
+.custom-navbar .nav-link {
+    padding: 10px 12px;
+}
+
+.logo {
+    height: 45px;
+    width: auto;
+    display: block;
+}
+
+.custom-navbar {
+    padding: 10px 0;
+}
+
+body {
+    overflow-y: scroll;
+}
+
+/* ===== SCROLL ANIMATION ===== */
+.fade-in {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.6s ease-out;
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.menu-item {
+    transition: 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+}
+
+.toast {
+    background-color: #ffc107 !important; /* yellow */
+    color: #000 !important;
+}
+
+/* override ALL bootstrap toast color variants */
+.toast.text-bg-success,
+.toast.text-bg-danger,
+.toast.text-bg-primary,
+.toast.text-bg-warning,
+.toast.text-bg-info,
+.toast.text-bg-dark {
+    background-color: #ffc107 !important;
+    color: #000 !important;
+}
